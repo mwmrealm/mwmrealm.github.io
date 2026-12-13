@@ -138,17 +138,14 @@
     <script>
       const fixLinkedIn = setInterval(() => {
         const links = document.querySelectorAll('a');
-        let fixed = false;
         links.forEach(link => {
           if (link.innerText.includes('@mailto:')) {
             link.href = "https://www.linkedin.com/in/mohammed-waqas-madanoor";
             link.innerText = "@linkedin.com/in/mohammed-waqas-madanoor";
             link.setAttribute('target', '_blank');
-            fixed = true;
           }
         });
-        if (fixed) clearInterval(fixLinkedIn);
-      }, 300);
+      }, 500);
     </script>
 
     <script>
