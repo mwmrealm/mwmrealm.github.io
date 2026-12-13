@@ -1,0 +1,151 @@
+{
+  "identity": {
+    "name": "Mohammed Waqas Madanoor",
+    "roleTitle": "Software Engineer",
+    "domain": "mwmrealm.github.io",
+    "location": "",
+    "timezone": "Asia/Shanghai"
+  },
+  "about": {
+    "headline": "Engineering ideas into useful digital products.",
+    "intro": "Software Engineer building web applications, mobile experiences, backend systems, and applied AI.",
+    "bio": [
+      "I build practical digital products across web, mobile, and backend development, with a focus on clear user experiences and maintainable engineering.",
+      "My work includes campus navigation, restaurant technology, marketplaces, AI-powered security tools, and productivity applications. I enjoy taking ideas from early design through implementation and deployment."
+    ],
+    "availability": "Open to software engineering opportunities and collaborations.",
+    "email": "mwm.realm@gmail.com",
+    "links": {
+      "email": {
+        "label": "Email",
+        "value": "mwm.realm@gmail.com",
+        "url": "mailto:mwm.realm@gmail.com",
+        "actionText": "CLICK TO COPY"
+      },
+      "linkedin": {
+        "label": "LinkedIn",
+        "value": "@linkedin.com/in/mohammed-waqas-madanoor",
+        "url": "https://www.linkedin.com/in/mohammed-waqas-madanoor",
+        "actionText": "OPEN PROFILE"
+      },
+      "github": {
+        "label": "GitHub",
+        "url": "https://github.com/mwmrealm"
+      },
+      "liveDemo": {
+        "label": "Live Demo",
+        "url": "https://mwmrealm.github.io/mapminds/"
+      }
+    },
+    "scope": [
+      "Software Engineering",
+      "Web Development",
+      "Backend Systems",
+      "Applied AI"
+    ],
+    "blocks": [
+      [
+        "Focus",
+        [
+          "Web Applications",
+          "Backend Engineering",
+          "Progressive Web Apps",
+          "Applied AI"
+        ]
+      ],
+      [
+        "Stack",
+        [
+          "Python",
+          "Java",
+          "C++",
+          "JavaScript",
+          "Dart",
+          "Flutter",
+          "FastAPI",
+          "Node.js",
+          "Firebase",
+          "MySQL",
+          "Git"
+        ]
+      ]
+    ]
+  },
+  "projects": [
+    {
+      "slot": "btq",
+      "title": "Tashtari",
+      "kind": "Restaurant platform",
+      "headline": "A connected ordering and operations experience for restaurants.",
+      "desc": "A restaurant platform built with Flutter and FastAPI, with a customer experience and separate staff dashboard. It brings together bilingual menus, QR table ordering, order tracking, reservations, and staff workflows, backed by Firebase.",
+      "role": "Freelance Software Engineer",
+      "tags": [
+        "Flutter",
+        "FastAPI",
+        "Firebase"
+      ],
+      "captions": [
+        "Customer experience",
+        "Restaurant operations"
+      ],
+      "url": "https://github.com/mwmrealm/tashtari.app"
+    },
+    {
+      "slot": "shield-tower",
+      "title": "MapMinds",
+      "kind": "Campus navigation PWA",
+      "headline": "Live campus navigation, QR discovery, and offline maps.",
+      "desc": "An installable bilingual campus navigator with live walking navigation, GPS tracking, rerouting, place search, QR scanning and generation, offline maps, and a place-management dashboard. Built for desktop and mobile browsers.",
+      "role": "Project Developer",
+      "tags": [
+        "JavaScript",
+        "Leaflet",
+        "PWA",
+        "OpenStreetMap"
+      ],
+      "captions": [
+        "Campus navigation",
+        "QR and offline maps"
+      ],
+      "url": "https://github.com/mwmrealm/mapminds"
+    },
+    {
+      "slot": "bynar",
+      "title": "PhishGuard AI",
+      "kind": "AI email security",
+      "headline": "A defensive email scanner combining rules and machine learning.",
+      "desc": "An email security application that checks suspicious messages using rule-based analysis and a TF-IDF plus Logistic Regression model. It includes single and batch scans, CSV upload, URL inspection, risk scoring, and a responsive PWA edition.",
+      "role": "Project Developer",
+      "tags": [
+        "Python",
+        "Flask",
+        "scikit-learn",
+        "PWA"
+      ],
+      "captions": [
+        "Email security",
+        "ML-assisted detection"
+      ],
+      "url": "https://github.com/mwmrealm/PhishGuard-AI"
+    },
+    {
+      "slot": "map",
+      "title": "Campus Reuse System",
+      "kind": "Campus marketplace",
+      "headline": "A university marketplace for student-to-student trading.",
+      "desc": "A campus marketplace that lets students authenticate with university email, browse and search listings, post items, message other users, and manage wishlists, profiles, and order history. The Flutter application connects to a backend API.",
+      "role": "Project Developer",
+      "tags": [
+        "Flutter",
+        "Python",
+        "REST API",
+        "SQL"
+      ],
+      "captions": [
+        "Student marketplace",
+        "Listings and messaging"
+      ],
+      "url": "https://github.com/mwmrealm/campus-pre-owned-app"
+    }
+  ]
+}
